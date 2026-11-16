@@ -31,8 +31,7 @@ const PORTFOLIO_DATA = {
     social: {
         github: "https://github.com/rohxn08"
     },
-    resume: {
-        url: "rohan_resume.pdf" // points to PDF placed in project root
+    resume: {url: "https://drive.google.com/file/d/12zDG5SWEZoIMMVF3aB04LFYS4ecl2PX6/view?usp=sharing" // points to PDF placed in project root
     },
     skills: {
         languages: ["Python", "C++", "C", "SQL", "Dart"],
@@ -146,7 +145,7 @@ const PORTFOLIO_DATA = {
             role: "AI Engineer Intern",
             company: "Kenpath",
             location: "Bangalore, India",
-            timeline: "Jul 2026 – Present",
+            timeline: "Aug 2026 – Oct 2026",
             description: "<strong>Apurva Pulse - Real-Time Agentic AI Expert Insight Platform</strong> (Jul 2026 – Present)<br>• <strong>Agentic AI Voice Platform:</strong> Engineered an agentic voice-interview system within the <strong>Apurva.ai</strong> ecosystem, enabling designers to run real-time conversational interviews with experts to surface insights on societal and topical questions.<br>• <strong>Latency Optimization (~3s → ~1.8s):</strong> Diagnosed and resolved dominant latency bottlenecks in the real-time voice pipeline — specifically the synchronous relevance-judge LLM call and blocking Supabase writes — via an async + speculative-caching refactor.<br>• <strong>Real-Time Interaction Pipeline:</strong> Built the core real-time interaction pipeline using <strong>LiveKit</strong> and <strong>Google's Gemini Live API (gemini-3.1-flash-live-preview)</strong>, powering natural spoken conversations between an AI agent and human experts.<br>• <strong>Interruption & Turn-Taking Calibration:</strong> Resolved mid-sentence agent interruption bugs by tuning Gemini Live's native Automatic Activity Detection (AAD) sensitivity settings, improving conversational naturalness and turn-taking accuracy.<br>• <strong>LiveKit Egress & Audio Extraction:</strong> Studied LiveKit Egress architecture and built expert-audio extraction from live sessions, persisting recordings as a verifiable record of interview responses.<br>• <strong>Interview Cloning & PDF Export:</strong> Designed and shipped an interview-cloning feature, letting one interview branch into multiple independently shareable, traceable child interviews without leaking parent-interview candidate data, alongside automated PDF insight report exporting.<br><br><strong>Apurva Lens - Agentic AI Personalization</strong> (Jul 2026 – Present)<br>• Engineered the personalization and memory layer for an Agentic AI societal platform using <strong>Mem0 (mem0ai)</strong> and <strong>Redis</strong> to track and persist user preferences across sessions.<br>• Designed a multi-session voting algorithm that caches session-level preferences in <strong>Redis</strong> and upserts user profiles to <strong>Qdrant</strong>, automatically consolidating preferences after every 5 sessions based on frequency or recency.<br>• Developed a routing pipeline using a specialized mini-agent to parse user prompts, map them to specific archetypes, and relay query context to the main agent for analysis of societal and economic factors.<br>• Integrated customized context controls in the UI, enabling users to choose representation profiles (NGO, MLA, Government Official), toggle database access (Public vs. Private), and adjust reasoning depth (Quick, Medium, Deep Dive).<br>• Implemented a system-prompt filtration layer for <strong>Mem0</strong> to validate memory updates, and configured telemetry and tracing workflows via <strong>Langfuse</strong>."
         },
         {
