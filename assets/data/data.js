@@ -1,10 +1,10 @@
 // Dynamic portfolio data for Manoj S
 const PORTFOLIO_DATA = {
     name: "Manoj S",
-    status: "BCA Student | Computer Vision & AI Developer",
+    status: "BCA Student | Aspiring Software Developer",
     tagline: "I build real-time computer vision systems — posture correction, sign language translation and ML models from the ground up using Python, OpenCV and MediaPipe.",
     rotatingRoles: ["Computer Vision", "Sign Language AI", "Posture Detection", "Machine Learning", "Python"],
-    location: "India",
+    location: "Koratagere, Karnataka",
     timezone: "Asia/Kolkata",
     stats: [
         { value: 7.3, decimals: 1, label: "CGPA" },
@@ -22,7 +22,7 @@ const PORTFOLIO_DATA = {
         <li style="margin-bottom: 0.5rem;">🤖 Built real-time <strong>posture correction</strong> and <strong>sign language</strong> systems</li>
         <li style="margin-bottom: 0.5rem;">🔍 Experienced in <strong>AI search algorithms, ML and NLP</strong></li>
         <li style="margin-bottom: 0.5rem;">🤝 Open to collaborating on <strong>Computer Vision, AI Projects</strong>, and <strong>ML applications</strong></li>
-        <li style="margin-bottom: 0.5rem;">📍 Based in <strong>India</strong></li>
+        <li style="margin-bottom: 0.5rem;">📍 Based in <strong>Koratagere, Karnataka</strong></li>
     </ul>
     `,
     contact: {
@@ -100,10 +100,18 @@ const PORTFOLIO_DATA = {
         {
             degree: "Bachelor of Computer Applications (BCA)",
             institution: "Vidya Vahini First Grade College",
-            location: "India",
-            timeline: "In Progress",
+            location: "Koratagere, Karnataka",
+            timeline: "2024 – Present",
             gpa: "7.3/10",
             coursework: ["Python", "Artificial Intelligence", "Machine Learning", "Computer Vision", "Data Structures", "Algorithms", "NLP"]
+        },
+        {
+            degree: "Pre-University Course (HEBA)",
+            institution: "Priyadarshini PU College",
+            location: "Koratagere, Karnataka",
+            timeline: "2022 – 2024",
+            gpa: "83.66%",
+            coursework: ["History", "Economics", "Business Studies", "Accountancy"]
         }
     ],
     certifications: [],
