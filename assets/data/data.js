@@ -32,7 +32,7 @@ const PORTFOLIO_DATA = {
     social: {
         github: ""
     },
-    resume: { url: "" },
+    resume: { url: "https://drive.google.com/file/d/1lznaXZDGACK4KM4lMJP7B0sRTt0EEmn0/view" },
     skills: {
         languages: ["Python", "Java", "C#", "C", "R"],
         ai_ml: ["Scikit-learn", "NumPy", "Pandas", "Matplotlib", "Linear Regression", "Data Preprocessing", "Model Training"],
