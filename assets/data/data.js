@@ -114,6 +114,12 @@ const PORTFOLIO_DATA = {
             coursework: ["History", "Economics", "Business Studies", "Accountancy"]
         }
     ],
-    certifications: [],
+    certifications: [
+        "IT-ITES SSC NASSCOM: Digital 101 Journey (CS Fundamentals)",
+        "IBM: Certificate of Appreciation — Career Day & Share Out Event, Tumkur",
+        "IBM: Getting Started with Artificial Intelligence",
+        "Infosys Springboard: Networking Fundamentals",
+        "Infosys Springboard: Basics of Python Programming"
+    ],
     extracurricular: []
 };
