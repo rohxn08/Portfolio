@@ -126,8 +126,8 @@
     // --------------------------------------------------------------- about
     function renderAbout() {
         const internships = (d.experience || []).length;
-        $('#about-lead').textContent = `With ${internships} AI internships under my belt,`;
-        $('#about-rest').textContent = 'I craft — memorable, intelligent systems: real-time voice agents, OCR pipelines and vision models that run on factory floors.';
+        $('#about-lead').textContent = d.aboutLead || `With ${internships} AI internship${internships !== 1 ? 's' : ''} under my belt,`;
+        $('#about-rest').textContent = d.aboutRest || 'I craft — memorable, intelligent systems: real-time voice agents, OCR pipelines and vision models that run on factory floors.';
 
         const stats = $('#about-stats');
         (d.stats || []).forEach(s => {
@@ -510,9 +510,9 @@
         const grid = $('#skills-grid');
         const groups = [
             ['languages', 'Languages'],
-            ['ai_ml', 'ML & Computer Vision'],
-            ['genai_nlp', 'GenAI, NLP & Vector DBs'],
-            ['agentic_ai', 'Agentic AI'],
+            ['ai_ml', 'AI & Machine Learning'],
+            ['genai_nlp', 'Computer Vision & NLP'],
+            ['agentic_ai', 'AI Concepts & Algorithms'],
             ['tools', 'Tools & Platforms'],
         ];
         groups.forEach(([key, label], i) => {
